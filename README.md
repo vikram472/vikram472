@@ -2,7 +2,7 @@
 
 # Hi, I'm Vikraman Amirthalingam 👋
 
-### Python Software Developer · AI/ML · Generative AI · Full-Stack Development
+### Python Software Developer · AI/ML · Generative AI 
 
 I build **practical AI solutions** — from understanding a problem and preparing data to model development, evaluation, API integration, and delivery.
 
