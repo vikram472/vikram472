@@ -18,7 +18,7 @@ I build **practical AI solutions** — from understanding a problem and preparin
 
 ## 👨‍💻 About Me
 
-- 💼 **Software Developer – Python** at **ELK Education Consultants Pvt Ltd** (since July 2025).
+- 💼 **Software Developer – Python** at **ELK Education Consultants Pvt Ltd** (since January 2025).
 - 🧠 Working across **machine learning, deep learning, NLP, LLM applications, computer vision, and speech processing**.
 - 🚀 Have independently handled projects from **requirements and solution design through implementation, testing, and delivery**.
 - 🌍 Based in **India**; interested in **AI/ML, Applied AI, and Python development opportunities** in India.
